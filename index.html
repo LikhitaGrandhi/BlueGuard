@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlueGuard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        🌊 BlueGuard
+    </nav>
+
+    <!-- Header -->
+    <div class="header">
+        <h1>Protecting Water Bodies Through Community Action</h1>
+        <p>Report pollution and help keep our lakes, rivers, ponds, and canals clean.</p>
+    </div>
+
+    <!-- Report Form -->
+    <div class="container">
+
+        <h2>Report Pollution</h2>
+
+        <input
+            type="text"
+            id="waterBody"
+            placeholder="Water Body Name">
+
+        <input
+            type="text"
+            id="location"
+            placeholder="Location">
+
+        <select id="severity">
+            <option value="Low">Low</option>
+            <option value="Medium">Medium</option>
+            <option value="High">High</option>
+        </select>
+
+        <textarea
+            id="description"
+            rows="5"
+            placeholder="Describe the pollution issue"></textarea>
+
+        <button onclick="addReport()">
+            Submit Report
+        </button>
+
+    </div>
+
+    <!-- Dashboard -->
+    <div class="stats">
+
+        <h2 style="margin-bottom:15px;">
+            Dashboard
+        </h2>
+
+        <div class="dashboard">
+
+            <div class="stat-card">
+                <h3 id="total">0</h3>
+                <p>Total Reports</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Search -->
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="search"
+            placeholder="🔍 Search reports..."
+            onkeyup="displayReports()">
+
+    </div>
+
+    <!-- Reports -->
+    <div id="reports">
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
